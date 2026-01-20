@@ -39,8 +39,8 @@ This project implements a **Facial Recognition System** using a **Siamese Neural
 
 1. **Clone the repository**:
 ```bash
-git clone https://github.com/utkarshrawat04/Facial-Recognition-using-Siamese-Network-and-Few-Shot-Learning.git
-cd Facial-Recognition-using-Siamese-Network-and-Few-Shot-Learning
+[git clone https://github.com/Tanish1302/FacialReognition_Using_SiameseNetworks_and_FewShotLearning
+cd FacialReognition_Using_SiameseNetworks_and_FewShotLearning
 ```
 
 2. **Create a virtual environment** *(optional but recommended)*:
